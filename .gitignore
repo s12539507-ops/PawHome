@@ -1,0 +1,10 @@
+# SQLite database is generated on first run
+data/*.db
+data/*.sqlite
+data/*.db-journal
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

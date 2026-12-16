@@ -1,0 +1,139 @@
+/* style.css - تصميم بسيط بألوان دافئة */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;               /* NFR-10: نص 16px على الأقل */
+    background: #fff5eb;
+    color: #4a3a47;
+}
+
+a { color: #e0654f; }
+h1, h2, h3 { margin: 0 0 10px; }
+
+/* ---------- شريط التنقل ---------- */
+.navbar {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+    gap: 10px; padding: 12px 24px; background: #fff;
+    border-bottom: 2px dashed #f0d9c8;
+}
+.logo { font-size: 24px; text-decoration: none; color: #ff8a78; }
+.links { display: flex; flex-wrap: wrap; gap: 6px; }
+.links a {
+    padding: 10px 16px; border-radius: 30px;
+    text-decoration: none; color: #4a3a47; font-weight: bold;
+}
+.links a.active { background: #ffd5cc; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+
+/* ---------- كروت ---------- */
+.card {
+    background: #fff; border: 2px solid #f0d9c8; border-radius: 22px;
+    padding: 20px; margin-bottom: 20px;
+    box-shadow: 0 5px 0 #f0d9c8;
+}
+
+/* ---------- الهيرو ---------- */
+.hero {
+    background: linear-gradient(90deg, #ffd5cc, #ffe7a8);
+    border-radius: 24px; padding: 28px; margin-bottom: 20px;
+}
+.hero h1 { font-size: 30px; }
+.hero p  { margin: 0; color: #7d6a78; }
+
+/* ---------- بحث وفلاتر ---------- */
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.filters input { flex: 1; min-width: 220px; margin: 0; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; }
+.chip {
+    min-height: 44px; padding: 0 20px; border-radius: 30px; cursor: pointer;
+    border: 2px solid #f0d9c8; background: #fff; font-weight: bold; font-size: 16px; color: #4a3a47;
+}
+.chip.active { background: #ff8a78; border-color: #ff8a78; color: #fff; }
+
+/* ---------- شبكة الحيوانات ---------- */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+.pet-card { text-decoration: none; color: inherit; display: block; margin: 0; }
+.pet-card:hover { transform: translateY(-3px); }
+
+.pet-img {
+    height: 180px; border-radius: 18px; background: #c9f0dd;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; margin-bottom: 10px;
+}
+.pet-img img   { width: 100%; height: 100%; object-fit: cover; }
+.pet-img .emoji { font-size: 70px; align-items: center; justify-content: center; }
+
+/* ---------- Badges ---------- */
+.badge {
+    display: inline-block; padding: 4px 12px; border-radius: 20px;
+    font-size: 14px; font-weight: bold; margin: 2px 2px 2px 0;
+}
+.badge.type      { background: #d3e8ff; color: #2f5d8a; }
+.badge.available { background: #c9f0dd; color: #1d7a52; }
+.badge.approved  { background: #c9f0dd; color: #1d7a52; }
+.badge.pending   { background: #ffe7a8; color: #8a6400; }
+.badge.adopted   { background: #e3d8f5; color: #5b3f8c; }
+.badge.rejected  { background: #ffd0d6; color: #b3263e; }
+.badge.cancelled { background: #ffd0d6; color: #b3263e; }
+
+/* ---------- حقول الإدخال والأزرار ---------- */
+label { display: block; font-weight: bold; margin: 12px 0 4px; }
+input, select, textarea {
+    width: 100%; min-height: 44px; padding: 10px 14px; margin-bottom: 10px;
+    border: 2px solid #f0d9c8; border-radius: 16px;
+    font-size: 16px; font-family: inherit; background: #fff;
+}
+.btn {
+    display: inline-block; min-height: 44px; padding: 10px 22px; margin-top: 6px;
+    border: none; border-radius: 30px; cursor: pointer;
+    font-size: 16px; font-weight: bold; text-decoration: none; text-align: center;
+}
+.btn-main   { background: #ff8a78; color: #fff; width: 100%; }
+.btn-ok     { background: #c9f0dd; color: #1d7a52; }
+.btn-danger { background: #ffd0d6; color: #b3263e; }
+.btn-light  { background: #f3e9df; color: #4a3a47; }
+
+/* ---------- رسائل ---------- */
+.msg { padding: 12px 16px; border-radius: 14px; margin: 12px 0; font-weight: bold; }
+.msg.ok    { background: #c9f0dd; color: #1d7a52; }
+.msg.error { background: #ffd0d6; color: #b3263e; }
+.msg.info  { background: #ffe7a8; color: #8a6400; }
+.empty { text-align: center; padding: 30px; font-size: 18px; }
+.hint  { font-size: 14px; color: #7d6a78; text-align: center; }
+
+/* ---------- صفحة Login ---------- */
+.auth-card { max-width: 420px; margin: 30px auto; }
+.tabs { display: flex; gap: 8px; margin-bottom: 10px; }
+.tabs a {
+    flex: 1; text-align: center; padding: 12px; border-radius: 30px;
+    background: #f3e9df; text-decoration: none; font-weight: bold; color: #4a3a47;
+}
+.tabs a.active { background: #ff8a78; color: #fff; }
+
+/* ---------- صفحة Pet Details ---------- */
+.detail { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.detail-img .pet-img { height: 360px; }
+.detail-img .emoji   { font-size: 120px; }
+
+/* ---------- My Applications + Admin ---------- */
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.thumb { width: 90px; }
+.thumb .pet-img { height: 70px; margin: 0; }
+.thumb .emoji   { font-size: 36px; }
+.grow { flex: 1; min-width: 160px; }
+.two-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.list-row {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    padding: 12px 0; border-bottom: 1px dashed #f0d9c8; justify-content: space-between;
+}
+.inline { display: flex; gap: 8px; }
+small { color: #7d6a78; }
+
+/* ---------- موبايل (NFR-11) ---------- */
+@media (max-width: 760px) {
+    .detail, .two-cols { grid-template-columns: 1fr; }
+    .detail-img .pet-img { height: 260px; }
+}
