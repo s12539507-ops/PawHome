@@ -3,7 +3,7 @@
 PawHome is a small web application that helps people find pets that need a home and apply to adopt them, while giving an administrator a simple dashboard to manage pets and review adoption requests.
 
 > **Team members:** Monia Mashaqi, Zain Mahmoud, Arwa Abdullah
->
+> 
 > **Course / Project:** هندسة برمجيات — د. ختام قادري
 ---
 
